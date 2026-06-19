@@ -1,0 +1,501 @@
+question,intent,sentiment
+Forest fire ka khatra hai in Pakistan,fire_risk,neutral
+Best forest to visit today,tourism,neutral
+Shikayat kahan karun,contact,neutral
+Camping rules in forests for students,tourism,negative
+What is deforestation?,deforestation,neutral
+Darakht katne ke nuqsanat please,deforestation,negative
+Best season for tree plantation,planting,neutral
+Shikayat kahan karun urgently,contact,neutral
+Which animals live in forests in Pakistan,wildlife,neutral
+What is deforestation,deforestation,neutral
+Jungle bachane ke tareeqe please,conservation,neutral
+Shikayat kahan karun,contact,negative
+Jungle ki qisam kya hai,forest_type,neutral
+Hi?,greeting,positive
+Jungle ghoomne ja sakte hain in Pakistan,tourism,positive
+Forests and rainfall urgently,climate,neutral
+Salam please,greeting,positive
+How do forests affect climate,climate,neutral
+Pakistan mein jungle kahan hain please,forest_type,neutral
+Salam?,greeting,positive
+Why are forests disappearing urgently,deforestation,negative
+Jungle mausam par asar in Pakistan,climate,neutral
+Report illegal cutting today,contact,negative
+Jungle mein kaun se janwar hote hain,wildlife,neutral
+Best forest to visit for students,tourism,negative
+Do forests support biodiversity today,wildlife,neutral
+Do forests support biodiversity please,wildlife,neutral
+Which animals live in forests urgently,wildlife,neutral
+Do forests reduce heat in Pakistan,climate,neutral
+Can you help me in Pakistan,greeting,positive
+Do forests support biodiversity please,wildlife,neutral
+Emergency forest number?,contact,positive
+What is deforestation urgently,deforestation,negative
+How to prevent forest fires please,fire_risk,negative
+How do I contact forest department,contact,positive
+Jungle ghoomne ja sakte hain today,tourism,positive
+What birds are found in forests in Pakistan,wildlife,neutral
+Forest office contact today,contact,negative
+Can tourists visit forests please,tourism,negative
+What causes wildfires,fire_risk,negative
+Jungle ghoomne ja sakte hain today,tourism,positive
+Assalamualaikum urgently,greeting,neutral
+Pakistan mein jungle kahan hain,forest_type,neutral
+Forest fire ka khatra hai today,fire_risk,neutral
+Shikayat kahan karun in Pakistan,contact,neutral
+Climate impact of forests for students,climate,neutral
+What birds are found in forests urgently,wildlife,neutral
+Camping rules in forests?,tourism,negative
+Forest fire ka khatra hai,fire_risk,negative
+Do forests reduce heat,climate,neutral
+Do forests support biodiversity for students,wildlife,neutral
+Which animals live in forests today,wildlife,neutral
+Jungle mausam par asar?,climate,neutral
+Jungle mein kaun se janwar hote hain urgently,wildlife,neutral
+Eco tourism guidelines please,tourism,positive
+Do forests support biodiversity in Pakistan,wildlife,neutral
+Jungle mein kaun se janwar hote hain in Pakistan,wildlife,neutral
+Do forests support biodiversity in Pakistan,wildlife,neutral
+How to reduce illegal logging please,conservation,positive
+Jungle mein kaun se janwar hote hain please,wildlife,neutral
+How do I contact forest department for students,contact,negative
+Are there endangered animals,wildlife,neutral
+Can tourists visit forests in Pakistan,tourism,negative
+Jungle ki qisam kya hai for students,forest_type,neutral
+Darakht kaise lagayein in Pakistan,planting,neutral
+Do forests reduce heat?,climate,neutral
+What types of forests exist please,forest_type,neutral
+Jungle mausam par asar please,climate,neutral
+Forest conservation methods today,conservation,neutral
+Report illegal cutting for students,contact,neutral
+How often should trees be watered today,planting,neutral
+Jungle mein kaun se janwar hote hain today,wildlife,neutral
+Hello please,greeting,neutral
+Do forests reduce heat urgently,climate,neutral
+Pakistan mein jungle kahan hain for students,forest_type,neutral
+What is deforestation in Pakistan,deforestation,negative
+Effects of cutting trees in Pakistan,deforestation,negative
+Hello please,greeting,positive
+Do forests support biodiversity for students,wildlife,neutral
+Which animals live in forests urgently,wildlife,neutral
+Salam urgently,greeting,positive
+What is deforestation for students,deforestation,neutral
+Which animals live in forests today,wildlife,neutral
+Emergency forest number,contact,positive
+Can you help me,greeting,positive
+Hello,greeting,neutral
+Do forests support biodiversity for students,wildlife,neutral
+How often should trees be watered please,planting,neutral
+How to prevent forest fires for students,fire_risk,negative
+Pakistan mein jungle kahan hain in Pakistan,forest_type,neutral
+How often should trees be watered in Pakistan,planting,neutral
+Assalamualaikum for students,greeting,neutral
+What birds are found in forests today,wildlife,neutral
+Pakistan mein jungle kahan hain for students,forest_type,neutral
+Can you help me?,greeting,neutral
+How often should trees be watered,planting,neutral
+Pakistan mein jungle kahan hain in Pakistan,forest_type,neutral
+Effects of cutting trees,deforestation,neutral
+How often should trees be watered urgently,planting,neutral
+Climate impact of forests in Pakistan,climate,neutral
+Darakht kaise lagayein,planting,neutral
+Shikayat kahan karun urgently,contact,neutral
+Camping rules in forests in Pakistan,tourism,negative
+Forests and rainfall urgently,climate,neutral
+Can you help me?,greeting,positive
+Report illegal cutting in Pakistan,contact,negative
+Forest conservation methods?,conservation,positive
+Effects of cutting trees please,deforestation,neutral
+Jungle bachane ke tareeqe today,conservation,positive
+How to stop deforestation for students,deforestation,neutral
+Emergency forest number in Pakistan,contact,negative
+Best forest to visit today,tourism,negative
+Assalamualaikum,greeting,neutral
+How do forests affect climate in Pakistan,climate,neutral
+Do forests reduce heat please,climate,neutral
+What birds are found in forests,wildlife,neutral
+Tell me about mangrove forests,forest_type,neutral
+Shikayat kahan karun for students,contact,positive
+Effects of cutting trees,deforestation,negative
+Tree planting tips today,planting,neutral
+Pakistan mein jungle kahan hain urgently,forest_type,neutral
+Forests and rainfall in Pakistan,climate,neutral
+Tell me about mangrove forests please,forest_type,neutral
+What types of forests exist today,forest_type,neutral
+Can you help me in Pakistan,greeting,positive
+Climate impact of forests today,climate,neutral
+How can forests be protected for students,conservation,positive
+Tree planting tips?,planting,neutral
+Hi?,greeting,positive
+Hello today,greeting,neutral
+How do I contact forest department in Pakistan,contact,negative
+Ways to stop deforestation in Pakistan,conservation,neutral
+What is deforestation,deforestation,negative
+Climate impact of forests please,climate,neutral
+Do forests support biodiversity?,wildlife,neutral
+Forests and rainfall for students,climate,neutral
+How often should trees be watered?,planting,neutral
+What types of forests exist urgently,forest_type,neutral
+Can tourists visit forests for students,tourism,negative
+Hello urgently,greeting,positive
+Effects of cutting trees in Pakistan,deforestation,negative
+What is a conifer forest for students,forest_type,neutral
+Are there endangered animals please,wildlife,neutral
+What is deforestation?,deforestation,negative
+How do I plant trees?,planting,neutral
+Effects of cutting trees urgently,deforestation,negative
+Shikayat kahan karun?,contact,neutral
+Pakistan mein jungle kahan hain please,forest_type,neutral
+How do I contact forest department today,contact,negative
+Forests and rainfall urgently,climate,neutral
+Best forest to visit?,tourism,positive
+Do forests support biodiversity today,wildlife,neutral
+Do forests support biodiversity urgently,wildlife,neutral
+How to reduce illegal logging please,conservation,positive
+Jungle bachane ke tareeqe,conservation,positive
+Smoke reported in forest for students,fire_risk,negative
+Best forest to visit today,tourism,neutral
+What types of forests exist for students,forest_type,neutral
+Effects of cutting trees please,deforestation,negative
+Salam today,greeting,positive
+Jungle mein kaun se janwar hote hain in Pakistan,wildlife,neutral
+Forest conservation methods urgently,conservation,neutral
+Best season for tree plantation please,planting,neutral
+How often should trees be watered,planting,neutral
+Can you help me in Pakistan,greeting,positive
+Best season for tree plantation,planting,neutral
+Hello?,greeting,neutral
+Forest fire warning today,fire_risk,negative
+Climate impact of forests,climate,neutral
+Effects of cutting trees,deforestation,negative
+Forest fire ka khatra hai please,fire_risk,neutral
+Pakistan mein jungle kahan hain?,forest_type,neutral
+Forest office contact in Pakistan,contact,neutral
+Darakht katne ke nuqsanat for students,deforestation,neutral
+What types of forests exist urgently,forest_type,neutral
+What is a conifer forest urgently,forest_type,neutral
+Tree planting tips urgently,planting,neutral
+Shikayat kahan karun for students,contact,negative
+Can tourists visit forests for students,tourism,neutral
+Jungle ghoomne ja sakte hain please,tourism,negative
+Hello please,greeting,neutral
+What causes wildfires?,fire_risk,neutral
+Jungle mausam par asar please,climate,neutral
+Hello please,greeting,neutral
+Best season for tree plantation in Pakistan,planting,neutral
+How to prevent forest fires for students,fire_risk,neutral
+How to reduce illegal logging?,conservation,positive
+Climate impact of forests in Pakistan,climate,neutral
+Can you help me please,greeting,positive
+Jungle ghoomne ja sakte hain today,tourism,positive
+Do forests reduce heat today,climate,neutral
+What birds are found in forests?,wildlife,neutral
+Eco tourism guidelines urgently,tourism,negative
+Eco tourism guidelines?,tourism,neutral
+What is deforestation in Pakistan,deforestation,neutral
+How to stop deforestation today,deforestation,neutral
+How often should trees be watered,planting,neutral
+Climate impact of forests today,climate,neutral
+Jungle mausam par asar urgently,climate,neutral
+What is deforestation,deforestation,neutral
+Tell me about mangrove forests today,forest_type,neutral
+Best season for tree plantation today,planting,neutral
+Hi in Pakistan,greeting,positive
+Jungle ki qisam kya hai urgently,forest_type,neutral
+Climate impact of forests urgently,climate,neutral
+Smoke reported in forest?,fire_risk,neutral
+Do forests reduce heat?,climate,neutral
+Do forests support biodiversity urgently,wildlife,neutral
+Forest fire warning urgently,fire_risk,neutral
+Hello?,greeting,neutral
+What causes wildfires urgently,fire_risk,neutral
+Tell me about mangrove forests in Pakistan,forest_type,neutral
+Tell me about mangrove forests?,forest_type,neutral
+Hello?,greeting,neutral
+Forest fire warning?,fire_risk,neutral
+Tree planting tips?,planting,neutral
+What causes wildfires in Pakistan,fire_risk,neutral
+Pakistan mein jungle kahan hain please,forest_type,neutral
+Jungle mein kaun se janwar hote hain for students,wildlife,neutral
+How do forests affect climate?,climate,neutral
+Jungle mein kaun se janwar hote hain,wildlife,neutral
+Best forest to visit?,tourism,neutral
+Jungle mein kaun se janwar hote hain?,wildlife,neutral
+What types of forests exist,forest_type,neutral
+Ways to stop deforestation,conservation,positive
+Smoke reported in forest?,fire_risk,negative
+How often should trees be watered today,planting,neutral
+What types of forests exist in Pakistan,forest_type,neutral
+Do forests support biodiversity for students,wildlife,neutral
+Best forest to visit,tourism,negative
+How to reduce illegal logging?,conservation,positive
+How do I plant trees urgently,planting,neutral
+Eco tourism guidelines today,tourism,positive
+Salam today,greeting,positive
+How do forests affect climate for students,climate,neutral
+Best season for tree plantation in Pakistan,planting,neutral
+Forest fire ka khatra hai in Pakistan,fire_risk,neutral
+Which animals live in forests,wildlife,neutral
+How to reduce illegal logging urgently,conservation,positive
+Forests and rainfall?,climate,neutral
+How to reduce illegal logging please,conservation,neutral
+Climate impact of forests for students,climate,neutral
+Forest office contact for students,contact,positive
+Forest fire warning for students,fire_risk,neutral
+What birds are found in forests?,wildlife,neutral
+Jungle ki qisam kya hai today,forest_type,neutral
+Smoke reported in forest please,fire_risk,neutral
+What birds are found in forests for students,wildlife,neutral
+Eco tourism guidelines for students,tourism,positive
+What birds are found in forests in Pakistan,wildlife,neutral
+How to stop deforestation in Pakistan,deforestation,neutral
+Best forest to visit please,tourism,negative
+Jungle ki qisam kya hai please,forest_type,neutral
+Do forests reduce heat urgently,climate,neutral
+What is deforestation in Pakistan,deforestation,negative
+Climate impact of forests in Pakistan,climate,neutral
+Can you help me,greeting,neutral
+Climate impact of forests urgently,climate,neutral
+Do forests reduce heat,climate,neutral
+Camping rules in forests please,tourism,negative
+Effects of cutting trees today,deforestation,negative
+Tell me about mangrove forests,forest_type,neutral
+Darakht kaise lagayein please,planting,neutral
+Darakht katne ke nuqsanat please,deforestation,neutral
+Are there endangered animals?,wildlife,neutral
+Camping rules in forests urgently,tourism,neutral
+Are there endangered animals,wildlife,neutral
+Jungle bachane ke tareeqe?,conservation,neutral
+What causes wildfires urgently,fire_risk,neutral
+Darakht katne ke nuqsanat?,deforestation,negative
+Darakht kaise lagayein in Pakistan,planting,neutral
+Jungle ghoomne ja sakte hain today,tourism,negative
+Salam today,greeting,positive
+How do I plant trees please,planting,neutral
+Effects of cutting trees,deforestation,neutral
+How to prevent forest fires urgently,fire_risk,neutral
+What causes wildfires,fire_risk,negative
+What is deforestation please,deforestation,negative
+Hi please,greeting,positive
+Are there endangered animals,wildlife,neutral
+Which animals live in forests urgently,wildlife,neutral
+Salam in Pakistan,greeting,positive
+How to stop deforestation,deforestation,negative
+What is deforestation?,deforestation,neutral
+Emergency forest number in Pakistan,contact,positive
+How to reduce illegal logging urgently,conservation,positive
+Forest office contact in Pakistan,contact,positive
+How do forests affect climate urgently,climate,neutral
+Hello in Pakistan,greeting,neutral
+Forest office contact please,contact,neutral
+Best forest to visit,tourism,negative
+What is deforestation today,deforestation,negative
+How do forests affect climate,climate,neutral
+How do I plant trees today,planting,neutral
+Forest fire warning?,fire_risk,neutral
+Best season for tree plantation urgently,planting,neutral
+Forest conservation methods?,conservation,neutral
+Report illegal cutting please,contact,neutral
+How do I plant trees urgently,planting,neutral
+Climate impact of forests today,climate,neutral
+Hi please,greeting,neutral
+Salam in Pakistan,greeting,neutral
+Camping rules in forests?,tourism,neutral
+Forest fire warning,fire_risk,neutral
+How to prevent forest fires please,fire_risk,negative
+Forests and rainfall for students,climate,neutral
+Tree planting tips,planting,neutral
+Pakistan mein jungle kahan hain?,forest_type,neutral
+Do forests reduce heat for students,climate,neutral
+What birds are found in forests in Pakistan,wildlife,neutral
+Do forests reduce heat urgently,climate,neutral
+Which animals live in forests urgently,wildlife,neutral
+Why are forests disappearing,deforestation,negative
+Eco tourism guidelines urgently,tourism,negative
+Shikayat kahan karun urgently,contact,positive
+Are there endangered animals please,wildlife,neutral
+Are there endangered animals in Pakistan,wildlife,neutral
+Climate impact of forests today,climate,neutral
+Can tourists visit forests urgently,tourism,neutral
+How to reduce illegal logging urgently,conservation,neutral
+Do forests reduce heat?,climate,neutral
+How to prevent forest fires,fire_risk,negative
+How to prevent forest fires?,fire_risk,neutral
+Assalamualaikum,greeting,positive
+Why are forests disappearing,deforestation,neutral
+Do forests reduce heat today,climate,neutral
+What is a conifer forest for students,forest_type,neutral
+Best forest to visit,tourism,positive
+Jungle ki qisam kya hai?,forest_type,neutral
+Effects of cutting trees today,deforestation,negative
+Are there endangered animals for students,wildlife,neutral
+Are there endangered animals please,wildlife,neutral
+Salam today,greeting,positive
+Ways to stop deforestation urgently,conservation,positive
+Smoke reported in forest in Pakistan,fire_risk,neutral
+How often should trees be watered?,planting,neutral
+Forests and rainfall in Pakistan,climate,neutral
+How do forests affect climate urgently,climate,neutral
+Shikayat kahan karun today,contact,negative
+Jungle mein kaun se janwar hote hain urgently,wildlife,neutral
+Assalamualaikum in Pakistan,greeting,neutral
+Forest fire warning urgently,fire_risk,negative
+What is deforestation for students,deforestation,negative
+Jungle mausam par asar please,climate,neutral
+How often should trees be watered for students,planting,neutral
+Climate impact of forests please,climate,neutral
+How to reduce illegal logging,conservation,neutral
+Darakht kaise lagayein today,planting,neutral
+How do I plant trees please,planting,neutral
+Do forests support biodiversity,wildlife,neutral
+Jungle mein kaun se janwar hote hain in Pakistan,wildlife,neutral
+What types of forests exist in Pakistan,forest_type,neutral
+What types of forests exist in Pakistan,forest_type,neutral
+Forest office contact please,contact,neutral
+Can tourists visit forests urgently,tourism,positive
+How do I plant trees,planting,neutral
+Jungle bachane ke tareeqe,conservation,positive
+What types of forests exist urgently,forest_type,neutral
+Hi for students,greeting,neutral
+Darakht katne ke nuqsanat?,deforestation,negative
+Why are forests disappearing urgently,deforestation,neutral
+Pakistan mein jungle kahan hain today,forest_type,neutral
+Forests and rainfall,climate,neutral
+Emergency forest number today,contact,positive
+Jungle mausam par asar today,climate,neutral
+How often should trees be watered?,planting,neutral
+Jungle mein kaun se janwar hote hain?,wildlife,neutral
+What types of forests exist for students,forest_type,neutral
+Emergency forest number please,contact,neutral
+Are there endangered animals for students,wildlife,neutral
+What birds are found in forests for students,wildlife,neutral
+Can tourists visit forests urgently,tourism,negative
+Tell me about mangrove forests in Pakistan,forest_type,neutral
+Assalamualaikum for students,greeting,positive
+Eco tourism guidelines please,tourism,positive
+Forest conservation methods in Pakistan,conservation,neutral
+Hello?,greeting,neutral
+Camping rules in forests in Pakistan,tourism,negative
+Ways to stop deforestation please,conservation,neutral
+How often should trees be watered?,planting,neutral
+Report illegal cutting please,contact,negative
+Forest fire ka khatra hai in Pakistan,fire_risk,neutral
+Forest conservation methods,conservation,neutral
+Ways to stop deforestation in Pakistan,conservation,positive
+Salam in Pakistan,greeting,positive
+What birds are found in forests in Pakistan,wildlife,neutral
+Assalamualaikum please,greeting,neutral
+Which animals live in forests urgently,wildlife,neutral
+Shikayat kahan karun urgently,contact,positive
+Jungle mausam par asar for students,climate,neutral
+How to stop deforestation in Pakistan,deforestation,neutral
+Ways to stop deforestation today,conservation,positive
+Do forests reduce heat please,climate,neutral
+Forest fire warning urgently,fire_risk,negative
+Jungle ki qisam kya hai in Pakistan,forest_type,neutral
+Best season for tree plantation today,planting,neutral
+Report illegal cutting,contact,positive
+Smoke reported in forest please,fire_risk,negative
+Jungle bachane ke tareeqe urgently,conservation,positive
+Ways to stop deforestation in Pakistan,conservation,neutral
+Salam please,greeting,neutral
+What is deforestation urgently,deforestation,negative
+Can you help me today,greeting,neutral
+Jungle bachane ke tareeqe?,conservation,positive
+Jungle mein kaun se janwar hote hain urgently,wildlife,neutral
+Do forests reduce heat for students,climate,neutral
+Can tourists visit forests in Pakistan,tourism,positive
+Best forest to visit today,tourism,negative
+Do forests support biodiversity,wildlife,neutral
+Jungle ki qisam kya hai?,forest_type,neutral
+Camping rules in forests,tourism,neutral
+Best season for tree plantation today,planting,neutral
+Can tourists visit forests?,tourism,negative
+Shikayat kahan karun today,contact,neutral
+Ways to stop deforestation please,conservation,neutral
+Camping rules in forests for students,tourism,negative
+Tell me about mangrove forests for students,forest_type,neutral
+Can you help me please,greeting,positive
+Tree planting tips please,planting,neutral
+Tree planting tips,planting,neutral
+Best forest to visit,tourism,positive
+Darakht katne ke nuqsanat,deforestation,negative
+Jungle mein kaun se janwar hote hain urgently,wildlife,neutral
+Eco tourism guidelines,tourism,positive
+What is a conifer forest in Pakistan,forest_type,neutral
+How do I plant trees?,planting,neutral
+Pakistan mein jungle kahan hain for students,forest_type,neutral
+Pakistan mein jungle kahan hain urgently,forest_type,neutral
+Assalamualaikum please,greeting,neutral
+Hello today,greeting,positive
+How to reduce illegal logging for students,conservation,neutral
+Ways to stop deforestation?,conservation,neutral
+Hello for students,greeting,positive
+Forest fire ka khatra hai?,fire_risk,neutral
+Hello today,greeting,neutral
+Emergency forest number for students,contact,negative
+How do I plant trees today,planting,neutral
+Assalamualaikum today,greeting,neutral
+Tree planting tips urgently,planting,neutral
+Tree planting tips for students,planting,neutral
+How do I contact forest department in Pakistan,contact,neutral
+Can tourists visit forests urgently,tourism,neutral
+Forests and rainfall today,climate,neutral
+Which animals live in forests in Pakistan,wildlife,neutral
+Forests and rainfall for students,climate,neutral
+Ways to stop deforestation?,conservation,positive
+Are there endangered animals,wildlife,neutral
+Darakht katne ke nuqsanat for students,deforestation,neutral
+Jungle ghoomne ja sakte hain urgently,tourism,negative
+Salam?,greeting,neutral
+Assalamualaikum?,greeting,positive
+Assalamualaikum?,greeting,neutral
+Which animals live in forests urgently,wildlife,neutral
+How to prevent forest fires urgently,fire_risk,neutral
+What is deforestation in Pakistan,deforestation,neutral
+Why are forests disappearing for students,deforestation,neutral
+Eco tourism guidelines please,tourism,neutral
+Forests and rainfall today,climate,neutral
+Eco tourism guidelines today,tourism,positive
+Jungle bachane ke tareeqe for students,conservation,neutral
+How to prevent forest fires urgently,fire_risk,negative
+Effects of cutting trees urgently,deforestation,negative
+Jungle ghoomne ja sakte hain urgently,tourism,negative
+Hi?,greeting,positive
+Forest conservation methods,conservation,neutral
+How to stop deforestation in Pakistan,deforestation,neutral
+What types of forests exist,forest_type,neutral
+Why are forests disappearing urgently,deforestation,negative
+Tree planting tips,planting,neutral
+Emergency forest number?,contact,positive
+Eco tourism guidelines please,tourism,positive
+How to prevent forest fires today,fire_risk,negative
+Which animals live in forests please,wildlife,neutral
+How do forests affect climate please,climate,neutral
+Forest fire warning urgently,fire_risk,neutral
+Emergency forest number please,contact,negative
+Forest office contact urgently,contact,positive
+What birds are found in forests?,wildlife,neutral
+Best season for tree plantation in Pakistan,planting,neutral
+Hello for students,greeting,neutral
+Emergency forest number today,contact,positive
+Eco tourism guidelines,tourism,negative
+What types of forests exist urgently,forest_type,neutral
+Forest fire warning for students,fire_risk,negative
+Shikayat kahan karun today,contact,negative
+Jungle bachane ke tareeqe?,conservation,positive
+How do I plant trees,planting,neutral
+Forests and rainfall?,climate,neutral
+What causes wildfires please,fire_risk,neutral
+Jungle ghoomne ja sakte hain for students,tourism,negative
+Forests and rainfall,climate,neutral
+How can forests be protected today,conservation,neutral
+Are there endangered animals for students,wildlife,neutral
+Forest fire warning today,fire_risk,negative
+How do forests affect climate urgently,climate,neutral
+Can you help me?,greeting,positive
+Smoke reported in forest today,fire_risk,neutral
+Tell me about mangrove forests today,forest_type,neutral
+What types of forests exist please,forest_type,neutral
+Jungle mein kaun se janwar hote hain today,wildlife,neutral
